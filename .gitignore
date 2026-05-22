@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+temp.wav
+X.npy
+X_features.npy
+y.npy
+y_labels.npy
