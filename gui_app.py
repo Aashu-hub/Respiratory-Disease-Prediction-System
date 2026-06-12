@@ -8,7 +8,7 @@ from scipy.io.wavfile import write
 import noisereduce as nr
 
 # LOAD MODEL
-model = load_model("respiratory_model.keras")
+model = load_model("respiratory_model_87.keras")
 
 # CLASS PREDICTION FUNCTION
 def final_prediction(label):
